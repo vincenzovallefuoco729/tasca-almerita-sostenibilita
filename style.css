@@ -567,10 +567,13 @@ a:focus-visible, button:focus-visible {
 /* ---- PULL QUOTE (citazione Alberto Tasca) -------------------------------------- */
 
 .pull-quote {
-    margin: 64px 0 0;
+    /* centrata nella pagina (margini orizzontali "auto" e testo al centro),
+       così si trova a metà della coppia di fotografie che segue */
+    margin: 64px auto 0;
     padding: 40px 0 0;
     border-top: 1px solid rgba(36, 36, 36, 0.14);
     max-width: 66ch;
+    text-align: center;
 }
 
 .pull-quote p {
@@ -595,28 +598,47 @@ a:focus-visible, button:focus-visible {
    Tre barre in altezza proporzionale al consumo idrico equivalente
    registrato da Tasca d'Almerita nel 2020, 2022 e 2024 (fonte: Report di
    Sostenibilità 2025, indicatore VIVA "Acqua"/Water Footprint). Nessuno
-   script: le altezze sono valori percentuali fissati in linea, calcolati
-   sul valore massimo della serie. */
+   script: le altezze sono valori in pixel fissati in linea, calcolati sul
+   valore massimo della serie (140 px = 2,91 Mm³).
+
+   Su desktop il grafico sta accanto al testo: .water-chart è una griglia a
+   due colonne, con titolo, introduzione e nota a sinistra e le barre a
+   destra, che occupano l'altezza di tutte e tre le righe. Sotto i 900px la
+   griglia si impila in una sola colonna (titolo, testo, grafico, nota). */
 
 .water-chart {
     margin-top: 64px;
     padding-top: 40px;
     border-top: 1px solid rgba(36, 36, 36, 0.14);
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    grid-template-areas:
+        "title bars"
+        "intro bars"
+        "note  bars";
+    column-gap: 56px;
+    align-items: start;
 }
 
 .water-chart h3 {
+    grid-area: title;
     font-size: 1.2rem;
     margin-bottom: 10px;
 }
 
-.water-chart-intro { max-width: 62ch; }
+.water-chart-intro {
+    grid-area: intro;
+    max-width: 62ch;
+}
 
 .water-bars {
+    grid-area: bars;
+    align-self: center;
     display: flex;
     align-items: flex-end;
+    justify-content: center;
     gap: 40px;
-    height: 170px;
-    margin: 32px 0 14px;
+    margin: 0;
     padding: 0 4px;
 }
 
@@ -625,7 +647,6 @@ a:focus-visible, button:focus-visible {
     flex-direction: column;
     align-items: center;
     justify-content: flex-end;
-    height: 100%;
     width: 92px;
 }
 
@@ -651,11 +672,28 @@ a:focus-visible, button:focus-visible {
 }
 
 .water-note {
+    grid-area: note;
     max-width: 62ch;
     font-size: 0.86rem;
     font-style: italic;
     color: #6B6152;
     margin-bottom: 0;
+}
+
+@media (max-width: 900px) {
+    .water-chart {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "title"
+            "intro"
+            "bars"
+            "note";
+    }
+
+    .water-bars {
+        margin: 32px 0 14px;
+        justify-content: flex-start;
+    }
 }
 
 @media (max-width: 500px) {
