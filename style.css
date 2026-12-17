@@ -20,6 +20,8 @@
        maiuscolo e con spaziatura tra le lettere.
    ============================================================================ */
 
+/* ---- VARIABILI E STILI DI BASE ---------------------------------------------- */
+
 :root {
     --ink: #242424;
     --ink-light: #3D3D3D;

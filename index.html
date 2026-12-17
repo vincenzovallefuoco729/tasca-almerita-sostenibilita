@@ -16,23 +16,28 @@
 
     <title>Tasca d'Almerita | Sostenibilità</title>
 
+    <!-- Favicon: monogramma "T" in oro (16 e 32 px) e icona per i dispositivi Apple -->
     <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16.png">
     <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
 
+    <!-- Foglio di stile: struttura (HTML) e presentazione (CSS) sono in file separati -->
     <link rel="stylesheet" href="style.css">
 
+    <!-- Google Fonts: EB Garamond per titoli e testo, Inter per pulsanti ed etichette -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@600&display=swap" rel="stylesheet">
 </head>
 <body>
 
+    <!-- HEADER: logo e menu di navigazione -->
     <header class="site-header">
         <div class="container header-inner">
             <a href="#top" class="logo">
                 <img src="img/logo.png" alt="Tasca d'Almerita" class="logo-img">
             </a>
 
+            <!-- Menu mobile: casella nascosta e icona "hamburger", aperto e chiuso solo da CSS -->
             <input type="checkbox" id="nav-toggle" class="nav-toggle-input">
             <label for="nav-toggle" class="nav-toggle-btn" aria-label="Apri il menu">
                 <span></span><span></span><span></span>
@@ -51,6 +56,7 @@
         </div>
     </header>
 
+    <!-- HERO: fotografia di apertura con titolo, sottotitolo e pulsante verso il report -->
     <section id="top" class="hero" style="background-image: url('img/grapes_hand_bw.jpg');">
         <div class="hero-overlay"></div>
 
@@ -70,6 +76,7 @@
 
     <main>
 
+        <!-- LA NOSTRA STORIA: presentazione dell'azienda, dati principali e percorso storico -->
         <section id="chi-siamo" class="section">
             <div class="container">
                 <span class="eyebrow">Dal 1830</span>
@@ -110,6 +117,7 @@
                     </div>
                 </div>
 
+                <!-- Percorso storico compatto: le cinque tappe principali -->
                 <div class="timeline-compact">
                     <div class="timeline-item">
                         <span class="timeline-year">2017</span>
@@ -135,6 +143,7 @@
             </div>
         </section>
 
+        <!-- LE CINQUE TENUTE: una scheda per tenuta, in un carosello -->
         <section id="tenute" class="section section-alt">
             <div class="container">
                 <span class="eyebrow">Un'unica famiglia, cinque terre</span>
@@ -146,6 +155,7 @@
                     il mouse.
                 </p>
 
+                <!-- Carosello: scorrimento nativo (overflow e scroll-snap); frecce e trascinamento col mouse sono gestiti dallo script in fondo alla pagina -->
                 <div class="carousel" id="tenuteCarousel">
                     <button type="button" class="carousel-arrow carousel-prev" aria-label="Tenuta precedente">&#8249;</button>
                     <div class="carousel-track estate-track" tabindex="0" aria-label="Elenco scorrevole delle cinque tenute">
@@ -230,6 +240,7 @@
             </div>
         </section>
 
+        <!-- I DIECI INGREDIENTI: i requisiti del protocollo SOStain, in un secondo carosello -->
         <section id="ingredienti" class="section section-alt">
             <div class="container">
                 <span class="eyebrow">Il protocollo SOStain</span>
@@ -241,6 +252,7 @@
                     Scorri il carosello con il dito, con il trackpad o trascinando con il mouse.
                 </p>
 
+                <!-- Stessa struttura e stesso script del carosello delle tenute -->
                 <div class="carousel" id="ingredientCarousel">
                     <button type="button" class="carousel-arrow carousel-prev" aria-label="Ingrediente precedente">&#8249;</button>
                     <div class="carousel-track ingredient-track" tabindex="0" aria-label="Elenco scorrevole dei dieci ingredienti della sostenibilità">
@@ -300,6 +312,7 @@
             </div>
         </section>
 
+        <!-- AMBIENTE E CLIMA: testo, dati ambientali, grafico dell'acqua, citazione e fotografie -->
         <section id="clima" class="section">
             <div class="container">
                 <span class="eyebrow">Ambiente e clima</span>
@@ -352,6 +365,7 @@
                     </div>
                 </div>
 
+                <!-- Grafico a barre solo HTML/CSS: consumo idrico equivalente nel 2020, 2022 e 2024, con altezze in pixel in scala tra loro -->
                 <div class="water-chart">
                     <h3>L'acqua, una risorsa da misurare</h3>
                     <p class="water-chart-intro">
@@ -386,6 +400,7 @@
                     </p>
                 </div>
 
+                <!-- Citazione di Alberto Tasca dalla lettera di apertura del Report 2025 -->
                 <blockquote class="pull-quote">
                     <p>"Oggi, dopo 15 anni di studio e sperimentazione, sentiamo che il
                        concetto di sostenibilità, inteso come semplice riduzione degli
@@ -394,6 +409,7 @@
                     <cite>Alberto Tasca, Report di Sostenibilità 2025</cite>
                 </blockquote>
 
+                <!-- Coppia di fotografie sulle certificazioni -->
                 <div class="photo-pair">
                     <figure>
                         <img src="img/bcorp_article.jpg" alt="Vendemmia a Regaleali con il marchio di certificazione B Corp">
@@ -407,6 +423,7 @@
             </div>
         </section>
 
+        <!-- LE PERSONE: lavoro stagionale, comunità locale e dati sociali -->
         <section id="persone" class="section section-alt">
             <div class="container">
                 <span class="eyebrow">Le persone</span>
@@ -453,6 +470,7 @@
                     </div>
                 </div>
 
+                <!-- Fotografia a piena larghezza: vendemmia a mano a San Lucio -->
                 <figure class="photo-wide">
                     <img src="img/vendemmia_persone.jpg" alt="Vendemmia a mano nel vigneto di San Lucio, alla tenuta Regaleali" style="object-position: center 55%;">
                     <figcaption>Vendemmia a mano nel vigneto di San Lucio, Tenuta Regaleali.</figcaption>
@@ -460,6 +478,7 @@
             </div>
         </section>
 
+        <!-- I NUMERI: sei cifre chiave -->
         <section id="numeri" class="section section-alt">
             <div class="container">
                 <span class="eyebrow">In sintesi</span>
@@ -493,6 +512,7 @@
             </div>
         </section>
 
+        <!-- DOWNLOAD: pulsante con il link diretto al PDF del Report 2025 -->
         <section id="download" class="section download-section">
             <div class="container download-inner">
                 <h2>Il Report di Sostenibilità 2025</h2>
@@ -501,6 +521,7 @@
                     requisiti del protocollo SOStain applicati a ciascuna delle cinque tenute.
                 </p>
                
+                <!-- Il PDF è ospitato da Tasca d'Almerita: l'attributo download è ignorato su un altro dominio, quindi il file si apre nel browser -->
                 <a class="btn btn-download"
                    href="https://cms.tascadalmerita.it/wp-content/uploads/2026/04/REPORT_SOSTAIN_TASCA_2025.pdf"
                    download
@@ -514,6 +535,7 @@
 
     </main>
 
+    <!-- FOOTER: nota didattica e fonte dei contenuti -->
     <footer class="site-footer">
         <div class="container">
             <p>Pagina realizzata a scopo didattico – Project Work Università Telematica Pegaso.</p>
@@ -521,6 +543,7 @@
         </div>
     </footer>
 
+    <!-- SCRIPT: JavaScript nativo, tre interazioni: chiusura del menu mobile, trascinamento col mouse e frecce dei caroselli -->
     <script>
         (function () {
             // Richiude il menu mobile quando si sceglie una voce
