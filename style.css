@@ -173,7 +173,7 @@ a:focus-visible, button:focus-visible {
     outline-offset: 4px;
 }
 
-/* Animazione stile "hamburger" -> "X" quando il menu è aperto */
+/* Animazione "hamburger" -> "X" quando il menu è aperto */
 #nav-toggle:checked ~ .nav-toggle-btn span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
 #nav-toggle:checked ~ .nav-toggle-btn span:nth-child(2) { opacity: 0; }
 #nav-toggle:checked ~ .nav-toggle-btn span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
@@ -193,7 +193,7 @@ a:focus-visible, button:focus-visible {
     background-repeat: no-repeat;
 }
 
-/* Piccolo invito a scorrere, in fondo all'hero: un dettaglio discreto, in Inter maiuscolo. */
+/* Piccolo invito a scorrere, in fondo all'hero */
 .scroll-cue {
     position: absolute;
     left: 50%;
@@ -326,7 +326,7 @@ a:focus-visible, button:focus-visible {
 
 .section-intro { max-width: 62ch; }
 
-/* ---- CHI SIAMO --------------------------------------------------- */
+/* ---- LA NOSTRA STORIA --------------------------------------------------- */
 
 .two-columns {
     display: grid;
