@@ -1,14 +1,9 @@
 /* ============================================================================
-   STYLE.CSS - Tasca d'Almerita, pagina sostenibilità
+   STYLE.CSS - Coltiviamo Sostenibilità
    ============================================================================
-   Uno stile sobrio e raffinato, ispirato all'estetica del sito ufficiale:
-   fondo scuro neutro, un solo accento cromatico (oro caldo, in tre
-   tonalità), ampio uso dello spazio bianco, tipografia editoriale.
-
    PALETTE:
      --ink        #242424   grigio scuro neutro (fondo scuro, campionato
-                             direttamente dalla fotografia in bianco e nero
-                             usata nell'hero)
+                             direttamente dalla foto usata nell'hero)
      --ink-light  #3D3D3D   grigio scuro più chiaro (sfumature, bordi su fondo scuro)
      --gold       #B8924A   oro caldo (accento cromatico)
      --gold-dark  #96762F   oro scuro (testi e numeri su fondo chiaro)
@@ -18,9 +13,9 @@
      --text       #2B2620   colore del testo corrente
 
    TIPOGRAFIA:
-     - "EB Garamond" (serif storico, sobrio) per titoli, testo corrente ed
+     - "EB Garamond" per titoli, testo corrente ed
        etichette introduttive.
-     - "Inter" (sans-serif) solo per gli elementi di interfaccia: pulsanti,
+     - "Inter" solo per gli elementi di interfaccia: pulsanti,
        invito a scorrere ("Scorri") ed etichetta "Tenuta" delle schede, in
        maiuscolo e con spaziatura tra le lettere.
    ============================================================================ */
@@ -95,9 +90,7 @@ a:focus-visible, button:focus-visible {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    /* "gap" garantisce una distanza minima dal logo anche quando il menu,
-       con tutte le sue voci, occupa quasi tutta la larghezza disponibile
-       (altrimenti "space-between" da solo può schiacciarlo contro il logo). */
+    /* "gap" garantisce una distanza minima dal logo. */
     gap: 40px;
     padding-top: 18px;
     padding-bottom: 18px;
@@ -114,8 +107,7 @@ a:focus-visible, button:focus-visible {
     text-transform: uppercase;
 }
 
-/* Logo come immagine (file bianco fornito dall'azienda): altezza fissa,
-   larghezza automatica per non deformare le proporzioni */
+/* Logo come immagine: altezza fissa, larghezza automatica. */
 .logo-img {
     display: block;
     height: 42px;
@@ -146,12 +138,7 @@ a:focus-visible, button:focus-visible {
 
 .main-nav a:hover { color: var(--gold-light); }
 
-/* ---- MENU MOBILE (checkbox hack, nessuno script) --------------------------------
-   L'interruttore è visibile solo sotto i 760px (regole nella media query in
-   fondo al file): qui sono definiti solo il suo aspetto e il fatto che, per
-   restare raggiungibile da tastiera, la casella è "nascosta" con questa
-   tecnica (posizione fuori schermo) invece che con un semplice
-   "display:none", che la renderebbe anche non selezionabile col tasto Tab. */
+/* ---- MENU MOBILE -------------------------------- */
 
 .nav-toggle-input {
     position: absolute;
@@ -184,7 +171,7 @@ a:focus-visible, button:focus-visible {
     outline-offset: 4px;
 }
 
-/* Animazione "hamburger" -> "X" quando il menu è aperto */
+/* Animazione stile "hamburger" -> "X" quando il menu è aperto */
 #nav-toggle:checked ~ .nav-toggle-btn span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
 #nav-toggle:checked ~ .nav-toggle-btn span:nth-child(2) { opacity: 0; }
 #nav-toggle:checked ~ .nav-toggle-btn span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
@@ -337,7 +324,7 @@ a:focus-visible, button:focus-visible {
 
 .section-intro { max-width: 62ch; }
 
-/* ---- CHI SIAMO: due colonne --------------------------------------------------- */
+/* ---- CHI SIAMO --------------------------------------------------- */
 
 .two-columns {
     display: grid;
@@ -371,7 +358,7 @@ a:focus-visible, button:focus-visible {
     color: #5A5346;
 }
 
-/* ---- FOTOGRAFIE (coppia e piena larghezza) -------------------------------------- */
+/* ---- FOTO -------------------------------------- */
 
 .photo-pair {
     margin-top: 56px;
@@ -408,7 +395,7 @@ a:focus-visible, button:focus-visible {
     border-radius: 2px;
 }
 
-/* Fotografia a piena larghezza (sezione "Le persone"): una fotografia panoramica orizzontale, che occupa tutta la larghezza del contenitore */
+/* Foto wide: una fotografia panoramica orizzontale, che occupa tutta la larghezza del contenitore */
 .photo-wide { margin-top: 48px; }
 
 .photo-wide img {
@@ -426,7 +413,7 @@ a:focus-visible, button:focus-visible {
     .photo-wide img { height: 260px; }
 }
 
-/* ---- PERCORSO STORICO COMPATTO (tappe chiave) ----------------------------------- */
+/* ---- PERCORSO STORICO COMPATTO ----------------------------------- */
 
 .timeline-compact {
     margin-top: 56px;
@@ -464,8 +451,7 @@ a:focus-visible, button:focus-visible {
     .timeline-compact { grid-template-columns: 1fr; }
 }
 
-/* ---- LE CINQUE TENUTE (carosello editoriale) ------------------------------------
-   Le cinque tenute sono in un carosello a larghezza di card fissa, che scorre allo stesso modo del carosello dei dieci ingredienti più sotto nella pagina: scorrimento nativo per dito/trackpad (overflow-x + scroll-snap, in .carousel-track) e un unico script di trascinamento con il mouse, condiviso da entrambi i caroselli. */
+/* ---- LE CINQUE TENUTE (carosello) ------------------------------------ */
 
 .estate-card {
     flex: 0 0 auto;
@@ -496,7 +482,7 @@ a:focus-visible, button:focus-visible {
     display: block;
 }
 
-/* Punto di inquadratura personalizzato per fotografia: nelle cinque foto delle tenute il soggetto principale si trova a un'altezza diversa dell'immagine originale, quindi ogni foto ha la propria regola "object-position". */
+/* Object position: nelle cinque foto delle tenute il soggetto principale si trova a un'altezza diversa dell'immagine originale, quindi ogni foto ha la propria regola "object-position". */
 .pos-regaleali { object-position: center 64%; }
 .pos-tascante  { object-position: center 70%; }
 .pos-capofaro  { object-position: center 30%; }
@@ -547,11 +533,9 @@ a:focus-visible, button:focus-visible {
     margin-bottom: 0;
 }
 
-/* ---- PULL QUOTE (citazione Alberto Tasca) -------------------------------------- */
+/* ---- PULL QUOTE -------------------------------------- */
 
 .pull-quote {
-    /* centrata nella pagina (margini orizzontali "auto" e testo al centro),
-       così si trova a metà della coppia di fotografie che segue */
     margin: 64px auto 0;
     padding: 40px 0 0;
     border-top: 1px solid rgba(36, 36, 36, 0.14);
@@ -577,17 +561,7 @@ a:focus-visible, button:focus-visible {
     color: var(--gold-dark);
 }
 
-/* ---- ACQUA: MINI GRAFICO A BARRE, SOLO HTML/CSS ---------------------------------
-   Tre barre in altezza proporzionale al consumo idrico equivalente
-   registrato da Tasca d'Almerita nel 2020, 2022 e 2024 (fonte: Report di
-   Sostenibilità 2025, indicatore VIVA "Acqua"/Water Footprint). Nessuno
-   script: le altezze sono valori in pixel fissati in linea, calcolati sul
-   valore massimo della serie (140 px = 2,91 Mm³).
-
-   Su desktop il grafico sta accanto al testo: .water-chart è una griglia a
-   due colonne, con titolo, introduzione e nota a sinistra e le barre a
-   destra, che occupano l'altezza di tutte e tre le righe. Sotto i 900px la
-   griglia si impila in una sola colonna (titolo, testo, grafico, nota). */
+/* ---- ACQUA: MINI GRAFICO A BARRE --------------------------------- */
 
 .water-chart {
     margin-top: 64px;
@@ -698,8 +672,6 @@ a:focus-visible, button:focus-visible {
     scroll-snap-type: x mandatory;
     scroll-behavior: smooth;
     padding: 4px 4px 28px;
-    /* scrollbar sottile e color oro: l'indicazione di scorrimento è affidata
-       anche alle frecce (su desktop), in linea con lo stile sobrio della pagina */
     scrollbar-width: thin;
     scrollbar-color: var(--gold) transparent;
     cursor: grab;
@@ -773,7 +745,7 @@ a:focus-visible, button:focus-visible {
 .carousel-prev { left: -20px; }
 .carousel-next { right: -20px; }
 
-/* ---- NUMERI CHIAVE ------------------------------------------------------------- */
+/* ---- I NUMERI ------------------------------------------------------------- */
 
 .numbers-grid {
     display: grid;
@@ -798,7 +770,7 @@ a:focus-visible, button:focus-visible {
 
 .number-block p { margin-top: 6px; font-size: 0.92rem; color: #5A5346; }
 
-/* ---- DOWNLOAD SECTION ----------------------------------------------------------- */
+/* ---- DOWNLOAD ----------------------------------------------------------- */
 
 .download-section {
     background-color: var(--ink);
@@ -821,7 +793,7 @@ a:focus-visible, button:focus-visible {
 }
 .site-footer p { margin: 0 0 4px; }
 
-/* ---- RESPONSIVE: SCHERMI STRETTI --------------------------------------------------- */
+/* ---- RESPONSIVE: MOBILE --------------------------------------------------- */
 
 @media (max-width: 760px) {
     /* Sotto i 760px il menu in linea, pensato per una riga larga, diventa un pannello a tendina: il bottone "hamburger" resta accanto al logo (l'intestazione mantiene la stessa riga), il menu si apre sotto di esso in un elenco verticale a piena larghezza, con una voce per riga. */
