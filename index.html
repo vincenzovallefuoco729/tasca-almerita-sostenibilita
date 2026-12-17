@@ -1,25 +1,11 @@
 <!DOCTYPE html>
 <!--
   ============================================================================
-  PROGETTO: Pagina web per il download del report di sostenibilità
-  AZIENDA:  Conte Tasca d'Almerita Società Agricola a R.L.
-            (tenuta fondativa Regaleali, Sclafani Bagni - Palermo, Sicilia)
-  AUTORE:   Vincenzo Vallefuoco - matricola 0312301117
-  UNIVERSITÀ: Pegaso - Informatica per le Aziende Digitali (L-31)
-
-  Questo file (index.html) definisce la STRUTTURA e i CONTENUTI della pagina.
-  Lo stile grafico è separato nel file "style.css".
-
-  NOTA SULLE IMMAGINI: la pagina usa fotografie reali. La fotografia
-  dell'hero è fornita con autorizzazione esplicita all'uso; quelle delle
-  cinque tenute sono ritagliate dalle pagine del Report di Sostenibilità
-  2025; quella della vendemmia a Regaleali con il marchio B Corp è tratta
-  dall'articolo ufficiale sulla certificazione. Il logo in intestazione è
-  il file ufficiale fornito dall'azienda.
-
-  Stile: sobrio, ispirato all'estetica del sito ufficiale senza replicarne
-  il layout, la tipografia o i contenuti. Fondo scuro neutro, un solo
-  accento cromatico (oro caldo), ampio uso dello spazio.
+  AUTORE:           Vincenzo Vallefuoco - Matricola n.0312301117
+  UNIVERSITÀ:       Pegaso - Informatica per le Aziende Digitali (L-31)
+  TITOLO TRACCIA:   Sviluppo di una pagina web per il download dei report di sostenibilità di un'impresa del settore primario
+  AZIENDA:          Conte Tasca d'Almerita Società Agricola a R.L.
+  TITOLO ELABORATO: Coltiviamo Sostenibilità: progettazione di una pagina web per la comunicazione del Report di Sostenibilità di Tasca d'Almerita
   ============================================================================
 -->
 <html lang="it">
@@ -30,39 +16,23 @@
 
     <title>Tasca d'Almerita | Sostenibilità</title>
 
-    <!-- Icona della scheda del browser (favicon): un monogramma originale ("T" in oro su fondo grigio scuro), coerente con la palette del sito. Il logo ufficiale, fornito in versione bianca, risulterebbe invisibile su una scheda chiara e, essendo molto largo e sottile, illeggibile alle dimensioni di una favicon (16-32 pixel). -->
     <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16.png">
     <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
 
     <link rel="stylesheet" href="style.css">
 
-    <!-- Google Fonts: "EB Garamond" per titoli e testo corrente; "Inter" solo
-         per gli elementi di interfaccia (pulsanti, invito "Scorri" ed
-         etichetta "Tenuta"), in maiuscolo -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@600&display=swap" rel="stylesheet">
 </head>
 <body>
 
-    <!-- ====================================================================
-         HEADER: intestazione minimale, con il logo ufficiale dell'azienda
-         (file bianco senza sfondo) e un menu di navigazione essenziale.
-    ==================================================================== -->
     <header class="site-header">
         <div class="container header-inner">
             <a href="#top" class="logo">
                 <img src="img/logo.png" alt="Tasca d'Almerita" class="logo-img">
             </a>
 
-            <!-- Interruttore del menu, visibile solo sotto i 760px (vedi la
-                 media query in fondo a style.css): una casella nascosta alla
-                 vista ma non "display:none", per restare raggiungibile da
-                 tastiera (Tab + Spazio), e un'etichetta a forma di icona
-                 "hamburger" ad essa collegata. Il menu si apre e chiude con
-                 la sola regola CSS "#nav-toggle:checked ~ .main-nav", senza
-                 una riga di JavaScript; lo script in fondo alla pagina si
-                 limita a richiudere il menu quando si sceglie una voce. -->
             <input type="checkbox" id="nav-toggle" class="nav-toggle-input">
             <label for="nav-toggle" class="nav-toggle-btn" aria-label="Apri il menu">
                 <span></span><span></span><span></span>
@@ -81,9 +51,6 @@
         </div>
     </header>
 
-    <!-- ====================================================================
-         HERO: fotografia in bianco e nero (mani che raccolgono uva), con testo sovrapposto essenziale.
-    ==================================================================== -->
     <section id="top" class="hero" style="background-image: url('img/grapes_hand_bw.jpg');">
         <div class="hero-overlay"></div>
 
@@ -103,7 +70,6 @@
 
     <main>
 
-        <!-- ================= CHI SIAMO / LA TENUTA ================= -->
         <section id="chi-siamo" class="section">
             <div class="container">
                 <span class="eyebrow">Dal 1830</span>
@@ -144,9 +110,6 @@
                     </div>
                 </div>
 
-                <!-- Percorso storico compatto: le tappe principali del cammino di
-                     sostenibilità dell'azienda, dalla prima certificazione al più
-                     recente riconoscimento istituzionale -->
                 <div class="timeline-compact">
                     <div class="timeline-item">
                         <span class="timeline-year">2017</span>
@@ -172,7 +135,6 @@
             </div>
         </section>
 
-        <!-- ================= LE CINQUE TENUTE ================= -->
         <section id="tenute" class="section section-alt">
             <div class="container">
                 <span class="eyebrow">Un'unica famiglia, cinque terre</span>
@@ -184,11 +146,6 @@
                     il mouse.
                 </p>
 
-                <!-- Carosello editoriale delle cinque tenute: stessa meccanica di scorrimento
-                     del carosello dei dieci ingredienti (vedi sezione #ingredienti), condivisa
-                     tramite le classi .carousel / .carousel-track e un unico script in fondo
-                     alla pagina. Il nome di ciascuna tenuta è sovrapposto alla fotografia, in
-                     un riquadro di larghezza fissa uguale per tutte e cinque. -->
                 <div class="carousel" id="tenuteCarousel">
                     <button type="button" class="carousel-arrow carousel-prev" aria-label="Tenuta precedente">&#8249;</button>
                     <div class="carousel-track estate-track" tabindex="0" aria-label="Elenco scorrevole delle cinque tenute">
@@ -273,7 +230,6 @@
             </div>
         </section>
 
-        <!-- ================= I DIECI INGREDIENTI ================= -->
         <section id="ingredienti" class="section section-alt">
             <div class="container">
                 <span class="eyebrow">Il protocollo SOStain</span>
@@ -285,14 +241,6 @@
                     Scorri il carosello con il dito, con il trackpad o trascinando con il mouse.
                 </p>
 
-                <!-- Carosello orizzontale: il contenitore .carousel-track usa lo
-                     scorrimento nativo del browser (overflow-x + scroll-snap), che da
-                     solo copre già lo scorrimento a dito su touch screen e con il
-                     trackpad, senza bisogno di alcun codice. Le frecce e il trascinamento
-                     con il mouse (utile su desktop, dove il solo mouse non permette di
-                     scorrere in orizzontale) sono invece gestiti dal piccolo script alla
-                     fine della pagina: l'unica eccezione alla scelta di non usare
-                     JavaScript nel resto del sito, motivata nel rapporto. -->
                 <div class="carousel" id="ingredientCarousel">
                     <button type="button" class="carousel-arrow carousel-prev" aria-label="Ingrediente precedente">&#8249;</button>
                     <div class="carousel-track ingredient-track" tabindex="0" aria-label="Elenco scorrevole dei dieci ingredienti della sostenibilità">
@@ -352,7 +300,6 @@
             </div>
         </section>
 
-        <!-- ================= AMBIENTE E CLIMA ================= -->
         <section id="clima" class="section">
             <div class="container">
                 <span class="eyebrow">Ambiente e clima</span>
@@ -405,12 +352,6 @@
                     </div>
                 </div>
 
-                <!-- Mini grafico a barre, solo HTML/CSS: il consumo idrico equivalente
-                     misurato dall'indicatore VIVA "Acqua" (Water Footprint, ISO 14046)
-                     nel 2020, 2022 e 2024 (fonte: Report di Sostenibilità 2025). Le tre
-                     barre sono in scala tra loro: nessuno script, le altezze sono valori
-                     in pixel fissati nell'attributo style, calcolati sul massimo della
-                     serie. -->
                 <div class="water-chart">
                     <h3>L'acqua, una risorsa da misurare</h3>
                     <p class="water-chart-intro">
@@ -445,7 +386,6 @@
                     </p>
                 </div>
 
-                <!-- Citazione di Alberto Tasca tratta dalla lettera di apertura del Report di Sostenibilità 2025 ("Presentazione"): il passaggio sul superamento della sola riduzione degli impatti -->
                 <blockquote class="pull-quote">
                     <p>"Oggi, dopo 15 anni di studio e sperimentazione, sentiamo che il
                        concetto di sostenibilità, inteso come semplice riduzione degli
@@ -454,10 +394,6 @@
                     <cite>Alberto Tasca, Report di Sostenibilità 2025</cite>
                 </blockquote>
 
-                <!-- Due fotografie relative alle certificazioni: la vendemmia a Regaleali
-                     (dall'articolo "Tasca d'Almerita è diventata una B Corp certificata")
-                     e la vista aerea del vigneto con i marchi delle tre certificazioni
-                     citate nel testo -->
                 <div class="photo-pair">
                     <figure>
                         <img src="img/bcorp_article.jpg" alt="Vendemmia a Regaleali con il marchio di certificazione B Corp">
@@ -471,7 +407,6 @@
             </div>
         </section>
 
-        <!-- ================= LE PERSONE E IL TERRITORIO ================= -->
         <section id="persone" class="section section-alt">
             <div class="container">
                 <span class="eyebrow">Le persone</span>
@@ -518,7 +453,6 @@
                     </div>
                 </div>
 
-                <!-- Fotografia della vendemmia manuale nel vigneto di San Lucio, Tenuta Regaleali -->
                 <figure class="photo-wide">
                     <img src="img/vendemmia_persone.jpg" alt="Vendemmia a mano nel vigneto di San Lucio, alla tenuta Regaleali" style="object-position: center 55%;">
                     <figcaption>Vendemmia a mano nel vigneto di San Lucio, Tenuta Regaleali.</figcaption>
@@ -526,7 +460,6 @@
             </div>
         </section>
 
-        <!-- ================= NUMERI CHIAVE ================= -->
         <section id="numeri" class="section section-alt">
             <div class="container">
                 <span class="eyebrow">In sintesi</span>
@@ -560,7 +493,6 @@
             </div>
         </section>
 
-        <!-- ================= DOWNLOAD ================= -->
         <section id="download" class="section download-section">
             <div class="container download-inner">
                 <h2>Il Report di Sostenibilità 2025</h2>
@@ -568,13 +500,7 @@
                     Il documento integrale, con gli indicatori del programma VIVA e i dieci
                     requisiti del protocollo SOStain applicati a ciascuna delle cinque tenute.
                 </p>
-                <!--
-                    Tasca d'Almerita pubblica il report come file PDF con collegamento
-                    diretto: il link sottostante punta quindi realmente al documento,
-                    non a una pagina di presentazione. L'attributo "download" è
-                    ignorato dai browser per i file ospitati su un altro dominio: il
-                    PDF si apre quindi nel browser e da lì può essere salvato.
-                -->
+               
                 <a class="btn btn-download"
                    href="https://cms.tascadalmerita.it/wp-content/uploads/2026/04/REPORT_SOSTAIN_TASCA_2025.pdf"
                    download
@@ -595,26 +521,9 @@
         </div>
     </footer>
 
-    <!--
-        Unico script della pagina, scritto in JavaScript nativo (nessuna libreria
-        esterna): si applica a entrambi i caroselli della pagina (le cinque
-        tenute e i dieci ingredienti), individuati tramite la classe .carousel
-        condivisa, invece di ripetere lo stesso codice due volte. Gestisce tre
-        interazioni che il solo CSS non copre:
-        1) la chiusura del menu mobile dopo la scelta di una voce;
-        2) il trascinamento orizzontale con il mouse (un mouse, a differenza del
-           dito o del trackpad, non può scorrere in orizzontale senza un aiuto);
-        3) le due frecce di navigazione, per chi preferisce non trascinare.
-        Lo scorrimento a dito su touch screen e con due dita sul trackpad
-        funziona invece già nativamente grazie a "overflow-x" e "scroll-snap"
-        definiti in style.css, senza bisogno di alcuno script.
-    -->
     <script>
         (function () {
-            // Richiude il menu mobile quando si sceglie una voce: il solo
-            // checkbox CSS apre/chiude il menu, ma non lo richiude da solo
-            // alla navigazione, perché l'ancora cambia pagina/scorre senza
-            // toccare la casella.
+            // Richiude il menu mobile quando si sceglie una voce
             var navToggle = document.getElementById('nav-toggle');
             if (navToggle) {
                 document.querySelectorAll('.main-nav a').forEach(function (link) {
@@ -632,7 +541,7 @@
                 var nextBtn = carousel.querySelector('.carousel-next');
                 if (!track) return;
 
-                // Trascinamento con il mouse (click, tieni premuto, trascina)
+                // Trascinamento con il mouse
                 var isDown = false;
                 var startX = 0;
                 var startScroll = 0;
@@ -653,9 +562,7 @@
                     track.scrollLeft = startScroll - (e.pageX - startX);
                 });
 
-                // Frecce: scorrono di una card alla volta (la larghezza si
-                // adatta da sola: legge la prima card figlia del carosello
-                // corrente, che sia .ingredient-card o .estate-card)
+                // Frecce: scorrono di una card alla volta
                 function cardStep() {
                     var card = track.firstElementChild;
                     return card ? card.getBoundingClientRect().width + 20 : 300;
