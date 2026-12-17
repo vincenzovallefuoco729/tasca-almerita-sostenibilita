@@ -54,9 +54,8 @@
 <body>
 
     <!-- ====================================================================
-         HEADER: intestazione minimale, con il nome dell'azienda in maiuscolo
-         spaziato (wordmark tipografico, in assenza del logo ufficiale) e un
-         menu di navigazione essenziale.
+         HEADER: intestazione minimale, con il logo ufficiale dell'azienda
+         (file bianco senza sfondo) e un menu di navigazione essenziale.
     ==================================================================== -->
     <header class="site-header">
         <div class="container header-inner">
@@ -93,7 +92,6 @@
     <!-- ====================================================================
          HERO: fotografia reale (mani che raccolgono uva, bianco e nero),
          fornita per il progetto, con testo sovrapposto essenziale.
-         Sostituisce la precedente illustrazione SVG.
     ==================================================================== -->
     <section id="top" class="hero" style="background-image: url('img/grapes_hand_bw.jpg');">
         <div class="hero-overlay"></div>
@@ -298,7 +296,7 @@
                     Scorri il carosello con il dito, con il trackpad o trascinando con il mouse.
                 </p>
 
-                <!-- Carosello orizzontale: il contenitore .ingredient-track usa lo
+                <!-- Carosello orizzontale: il contenitore .carousel-track usa lo
                      scorrimento nativo del browser (overflow-x + scroll-snap), che da
                      solo copre già lo scorrimento a dito su touch screen e con il
                      trackpad, senza bisogno di alcun codice. Le frecce e il trascinamento
@@ -332,7 +330,7 @@
                         <article class="ingredient-card">
                             <span class="ingredient-num">05</span>
                             <h3>Materie prime locali</h3>
-                            <p>Il 100% delle uve e il 75% dei servizi impiegati provengono dal territorio siciliano, da fornitori situati nei dintorni delle tenute.</p>
+                            <p>Il 100% delle uve proviene dalla Sicilia, e siciliani sono anche il 54% dei fornitori di materie prime.</p>
                         </article>
                         <article class="ingredient-card">
                             <span class="ingredient-num">06</span>
@@ -369,17 +367,19 @@
         <section id="clima" class="section">
             <div class="container">
                 <span class="eyebrow">Ambiente e clima</span>
-                <h2>Un modello che guarda oltre l'impatto zero</h2>
+                <h2>Dalla riduzione degli impatti alla rigenerazione</h2>
                 <div class="two-columns">
                     <div>
                         <p>
                             Alberto Tasca descrive nella lettera che apre il report un orizzonte
-                            che va oltre la semplice sostenibilità: un modello "Nature Positive",
-                            capace di restituire al territorio più valore di quanto l'attività
-                            dell'azienda ne consumi. È il motivo per cui Tasca d'Almerita è stata
-                            tra i soci fondatori di SOStain nel 2010 e, nel 2017, la prima cantina
-                            italiana a ottenere la certificazione VIVA/SOStain a livello di intera
-                            organizzazione.
+                            che va oltre la semplice sostenibilità: dopo quindici anni di studio
+                            e sperimentazione, la sostenibilità intesa come semplice riduzione
+                            degli impatti non è più sufficiente, e la sfida diventa rigenerare.
+                            La lettera racchiude questa visione in una parola, "armonia",
+                            declinata in tre forme: armonia nel suolo, armonia umana, armonia
+                            nel vino. Tasca d'Almerita è stata tra i soci fondatori di SOStain
+                            nel 2010 e, nel 2017, la prima cantina italiana a ottenere la
+                            certificazione VIVA/SOStain a livello di intera organizzazione.
                         </p>
                         <p>
                             Nel marzo 2023 Tasca d'Almerita è diventata anche B Corp certificata,
@@ -387,12 +387,13 @@
                             rispettano alti standard di performance sociale e ambientale. Con una
                             modifica statutaria, l'azienda è inoltre diventata Società Benefit,
                             impegnandosi giuridicamente ad affiancare agli obiettivi di profitto
-                            anche finalità di beneficio comune. Oggi la Fondazione SOStain Sicilia,
-                            presieduta da Alberto Tasca dal 2020, riunisce 39 cantine siciliane
-                            impegnate nello stesso percorso.
+                            anche finalità di beneficio comune. Oggi la Fondazione SOStain
+                            Sicilia, costituita nel 2020 per promuovere, coordinare e tutelare
+                            il programma e presieduta da Alberto Tasca, riunisce le cantine
+                            siciliane impegnate nello stesso percorso.
                         </p>
                         <p>
-                            Sul fronte energetico, dal 2011 al 2024 gli impianti fotovoltaici delle
+                            Sul fronte energetico, dal 2011 al 2025 gli impianti fotovoltaici delle
                             tenute hanno generato complessivamente quasi 7 milioni di kWh di energia
                             rinnovabile, evitando l'emissione di oltre 1.300 tonnellate di CO₂: una
                             leva strutturale, non occasionale, della strategia di riduzione delle
@@ -434,7 +435,7 @@
                     <div class="water-bars" role="img" aria-label="Consumo idrico equivalente: circa 274.000 metri cubi nel 2020, 1,69 milioni nel 2022, 2,91 milioni nel 2024">
                         <div class="water-bar">
                             <span class="water-bar-value">0,27 Mm³</span>
-                            <div class="water-bar-fill" style="height: 12%;"></div>
+                            <div class="water-bar-fill" style="height: 9%;"></div>
                             <span class="water-bar-year">2020</span>
                         </div>
                         <div class="water-bar">
@@ -458,7 +459,7 @@
 
                 <!-- Citazione di Alberto Tasca tratta dalla lettera di apertura del
                      Report di Sostenibilità 2025 ("Presentazione"): il passaggio sul
-                     superamento del concetto di impatto zero, che dà il titolo a
+                     superamento della sola riduzione degli impatti, che dà il titolo a
                      questa stessa sezione della pagina -->
                 <blockquote class="pull-quote">
                     <p>"Oggi, dopo 15 anni di studio e sperimentazione, sentiamo che il
@@ -584,11 +585,11 @@
                     requisiti del protocollo SOStain applicati a ciascuna delle cinque tenute.
                 </p>
                 <!--
-                    A differenza di un caso precedentemente valutato per questo stesso progetto,
-                    in cui il report era pubblicato solo come pagina interattiva non scaricabile,
-                    Tasca d'Almerita pubblica il report come file PDF con collegamento diretto:
-                    il link sottostante punta quindi realmente al documento, non a una pagina di
-                    presentazione.
+                    Tasca d'Almerita pubblica il report come file PDF con collegamento
+                    diretto: il link sottostante punta quindi realmente al documento,
+                    non a una pagina di presentazione. L'attributo "download" è
+                    ignorato dai browser per i file ospitati su un altro dominio: il
+                    PDF si apre quindi nel browser e da lì può essere salvato.
                 -->
                 <a class="btn btn-download"
                    href="https://cms.tascadalmerita.it/wp-content/uploads/2026/04/REPORT_SOSTAIN_TASCA_2025.pdf"
@@ -614,11 +615,12 @@
         Unico script della pagina, scritto in JavaScript nativo (nessuna libreria
         esterna): si applica a entrambi i caroselli della pagina (le cinque
         tenute e i dieci ingredienti), individuati tramite la classe .carousel
-        condivisa, invece di ripetere lo stesso codice due volte. Gestisce due
-        interazioni che lo scorrimento nativo del browser non copre da solo:
-        1) il trascinamento orizzontale con il mouse (un mouse, a differenza del
+        condivisa, invece di ripetere lo stesso codice due volte. Gestisce tre
+        interazioni che il solo CSS non copre:
+        1) la chiusura del menu mobile dopo la scelta di una voce;
+        2) il trascinamento orizzontale con il mouse (un mouse, a differenza del
            dito o del trackpad, non può scorrere in orizzontale senza un aiuto);
-        2) le due frecce di navigazione, per chi preferisce non trascinare.
+        3) le due frecce di navigazione, per chi preferisce non trascinare.
         Lo scorrimento a dito su touch screen e con due dita sul trackpad
         funziona invece già nativamente grazie a "overflow-x" e "scroll-snap"
         definiti in style.css, senza bisogno di alcuno script.

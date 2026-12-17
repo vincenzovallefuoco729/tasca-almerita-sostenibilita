@@ -1,25 +1,28 @@
 /* ============================================================================
    STYLE.CSS - Tasca d'Almerita, pagina sostenibilità
    ============================================================================
-   Uno stile deliberatamente più sobrio e raffinato rispetto ai progetti
-   precedenti, ispirato all'estetica del sito ufficiale: fondo quasi nero,
-   un solo accento cromatico (oro caldo), ampio uso dello spazio bianco,
-   tipografia editoriale con numerazione delle sezioni.
+   Uno stile sobrio e raffinato, ispirato all'estetica del sito ufficiale:
+   fondo scuro neutro, un solo accento cromatico (oro caldo, in tre
+   tonalità), ampio uso dello spazio bianco, tipografia editoriale.
 
    PALETTE:
      --ink        #242424   grigio scuro neutro (fondo scuro, campionato
                              direttamente dalla fotografia in bianco e nero
                              usata nell'hero)
      --ink-light  #3D3D3D   grigio scuro più chiaro (sfumature, bordi su fondo scuro)
-     --gold       #B8924A   oro caldo (unico accento cromatico)
+     --gold       #B8924A   oro caldo (accento cromatico)
+     --gold-dark  #96762F   oro scuro (testi e numeri su fondo chiaro)
      --gold-light #D4B472   oro chiaro (dettagli su fondo scuro)
      --cream      #F7F2E9   avorio caldo (sfondo principale)
      --stone      #EDE6D6   sfondo alternato, leggermente più scuro
+     --text       #2B2620   colore del testo corrente
 
    TIPOGRAFIA:
-     - "EB Garamond" (serif storico, sobrio) per i titoli.
-     - "EB Garamond" per l'intera pagina: titoli, testo corrente ed
-       etichette maiuscole spaziate, in un'unica famiglia tipografica.
+     - "EB Garamond" (serif storico, sobrio) per titoli, testo corrente ed
+       etichette introduttive.
+     - "Inter" (sans-serif) solo per gli elementi di interfaccia: pulsanti,
+       invito a scorrere ("Scorri") ed etichetta "Tenuta" delle schede, in
+       maiuscolo e con spaziatura tra le lettere.
    ============================================================================ */
 
 :root {
@@ -674,9 +677,8 @@ a:focus-visible, button:focus-visible {
     scroll-snap-type: x mandatory;
     scroll-behavior: smooth;
     padding: 4px 4px 28px;
-    /* nasconde la scrollbar del browser: l'indicazione di scorrimento è
-       affidata alle frecce e al bordo sfumato, più coerenti con lo stile
-       sobrio della pagina */
+    /* scrollbar sottile e color oro: l'indicazione di scorrimento è affidata
+       anche alle frecce (su desktop), in linea con lo stile sobrio della pagina */
     scrollbar-width: thin;
     scrollbar-color: var(--gold) transparent;
     cursor: grab;
