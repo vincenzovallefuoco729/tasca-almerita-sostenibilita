@@ -204,9 +204,7 @@ a:focus-visible, button:focus-visible {
     background-repeat: no-repeat;
 }
 
-/* Piccolo invito a scorrere, in fondo all'hero: un dettaglio discreto,
-   ripreso nello spirito (non nella grafica) del sito ufficiale, che usa
-   un analogo richiamo testuale ("Scorri e scopri") su ogni sua pagina. */
+/* Piccolo invito a scorrere, in fondo all'hero: un dettaglio discreto, in Inter maiuscolo. */
 .scroll-cue {
     position: absolute;
     left: 50%;
@@ -410,10 +408,7 @@ a:focus-visible, button:focus-visible {
     border-radius: 2px;
 }
 
-/* Fotografia a piena larghezza (sezione "Le persone"): a differenza di
-   .photo-full, pensata per un'immagine verticale di formato contenuto,
-   questa ospita una fotografia panoramica orizzontale che merita più
-   spazio */
+/* Fotografia a piena larghezza (sezione "Le persone"): una fotografia panoramica orizzontale, che occupa tutta la larghezza del contenitore */
 .photo-wide { margin-top: 48px; }
 
 .photo-wide img {
@@ -470,14 +465,7 @@ a:focus-visible, button:focus-visible {
 }
 
 /* ---- LE CINQUE TENUTE (carosello editoriale) ------------------------------------
-   La precedente versione disponeva le cinque tenute in una griglia
-   "auto-fit": su schermi di larghezza intermedia questo lasciava
-   un'ultima riga incompleta (ad es. 3+2), con proporzioni sbilanciate.
-   Il carosello a larghezza di card fissa risolve il problema ed è reso
-   scorrevole allo stesso modo del carosello dei dieci ingredienti più
-   sotto nella pagina: scorrimento nativo per dito/trackpad (overflow-x
-   + scroll-snap, in .carousel-track) e un unico script di trascinamento
-   con il mouse, condiviso da entrambi i caroselli. */
+   Le cinque tenute sono in un carosello a larghezza di card fissa, che scorre allo stesso modo del carosello dei dieci ingredienti più sotto nella pagina: scorrimento nativo per dito/trackpad (overflow-x + scroll-snap, in .carousel-track) e un unico script di trascinamento con il mouse, condiviso da entrambi i caroselli. */
 
 .estate-card {
     flex: 0 0 auto;
@@ -508,12 +496,7 @@ a:focus-visible, button:focus-visible {
     display: block;
 }
 
-/* Punto di inquadratura personalizzato per fotografia: nelle cinque foto
-   delle tenute il soggetto principale (il faro, le rovine, il casale,
-   l'orizzonte) si trova a un'altezza diversa dell'immagine originale.
-   Un solo "object-position: center" per tutte avrebbe tagliato in modo
-   casuale il soggetto in alcune di esse — da cui queste cinque regole,
-   una per fotografia, al posto di un valore unico. */
+/* Punto di inquadratura personalizzato per fotografia: nelle cinque foto delle tenute il soggetto principale si trova a un'altezza diversa dell'immagine originale, quindi ogni foto ha la propria regola "object-position". */
 .pos-regaleali { object-position: center 64%; }
 .pos-tascante  { object-position: center 70%; }
 .pos-capofaro  { object-position: center 30%; }
@@ -841,12 +824,7 @@ a:focus-visible, button:focus-visible {
 /* ---- RESPONSIVE: SCHERMI STRETTI --------------------------------------------------- */
 
 @media (max-width: 760px) {
-    /* Sotto i 760px il menu in linea (pensato per una riga larga) è quello
-       che affastellava le voci più lunghe una sull'altra. Al suo posto, un
-       pannello a tendina: il bottone "hamburger" resta accanto al logo
-       (l'intestazione mantiene la stessa riga, non si impila più in
-       colonna), il menu si apre sotto di esso in un elenco verticale a
-       piena larghezza, con una voce per riga. */
+    /* Sotto i 760px il menu in linea, pensato per una riga larga, diventa un pannello a tendina: il bottone "hamburger" resta accanto al logo (l'intestazione mantiene la stessa riga), il menu si apre sotto di esso in un elenco verticale a piena larghezza, con una voce per riga. */
     .nav-toggle-btn { display: flex; }
 
     .main-nav {

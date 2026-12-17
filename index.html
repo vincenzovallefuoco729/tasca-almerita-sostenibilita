@@ -10,17 +10,16 @@
   Questo file (index.html) definisce la STRUTTURA e i CONTENUTI della pagina.
   Lo stile grafico è separato nel file "style.css".
 
-  NOTA SULLE IMMAGINI: la sezione di apertura, la sezione "La nostra storia",
-  "Le cinque tenute", "Ambiente e clima" e "Le persone" utilizzano fotografie
-  reali, fornite per il progetto dall'autore (alcune di provenienza Pexels a
-  licenza libera, altre tratte dal sito ufficiale di Tasca d'Almerita con
-  autorizzazione esplicita richiesta all'azienda). Il logo in intestazione
-  è il file ufficiale fornito dall'azienda. La palette cromatica e alcuni
-  dettagli compositivi (il nome della tenuta sovrapposto alla fotografia,
-  l'invito a scorrere in apertura) richiamano l'eleganza sobria osservata
-  sul sito ufficiale, senza replicarne il layout, la tipografia o i
-  contenuti: fondo scuro quasi nero, un solo accento cromatico (oro caldo),
-  ampio uso di spazio bianco.
+  NOTA SULLE IMMAGINI: la pagina usa fotografie reali. La fotografia
+  dell'hero è fornita con autorizzazione esplicita all'uso; quelle delle
+  cinque tenute sono ritagliate dalle pagine del Report di Sostenibilità
+  2025; quella della vendemmia a Regaleali con il marchio B Corp è tratta
+  dall'articolo ufficiale sulla certificazione. Il logo in intestazione è
+  il file ufficiale fornito dall'azienda.
+
+  Stile: sobrio, ispirato all'estetica del sito ufficiale senza replicarne
+  il layout, la tipografia o i contenuti. Fondo scuro neutro, un solo
+  accento cromatico (oro caldo), ampio uso dello spazio.
   ============================================================================
 -->
 <html lang="it">
@@ -31,23 +30,16 @@
 
     <title>Tasca d'Almerita | Sostenibilità</title>
 
-    <!-- Icona della scheda del browser (favicon): un monogramma originale
-         ("T" in oro su fondo grigio scuro), coerente con la palette del
-         sito. Il logo ufficiale, fornito in versione bianca, non è
-         utilizzabile direttamente come favicon: risulterebbe invisibile su
-         uno sfondo di scheda chiaro, e il wordmark completo, molto largo e
-         sottile, diventerebbe illeggibile alle dimensioni ridotte (16-32
-         pixel) a cui un'icona di scheda viene normalmente mostrata. -->
+    <!-- Icona della scheda del browser (favicon): un monogramma originale ("T" in oro su fondo grigio scuro), coerente con la palette del sito. Il logo ufficiale, fornito in versione bianca, risulterebbe invisibile su una scheda chiara e, essendo molto largo e sottile, illeggibile alle dimensioni di una favicon (16-32 pixel). -->
     <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16.png">
     <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
 
     <link rel="stylesheet" href="style.css">
 
-    <!-- Google Fonts: "EB Garamond" per titoli e testo corrente; "Inter"
-         reintrodotto per il solo testo dei pulsanti, in maiuscolo, secondo
-         un registro tipografico diverso e più marcatamente "da interfaccia"
-         rispetto al resto della pagina -->
+    <!-- Google Fonts: "EB Garamond" per titoli e testo corrente; "Inter" solo
+         per gli elementi di interfaccia (pulsanti, invito "Scorri" ed
+         etichetta "Tenuta"), in maiuscolo -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@600&display=swap" rel="stylesheet">
 </head>
@@ -90,8 +82,7 @@
     </header>
 
     <!-- ====================================================================
-         HERO: fotografia reale (mani che raccolgono uva, bianco e nero),
-         fornita per il progetto, con testo sovrapposto essenziale.
+         HERO: fotografia in bianco e nero (mani che raccolgono uva), con testo sovrapposto essenziale.
     ==================================================================== -->
     <section id="top" class="hero" style="background-image: url('img/grapes_hand_bw.jpg');">
         <div class="hero-overlay"></div>
@@ -197,9 +188,7 @@
                      del carosello dei dieci ingredienti (vedi sezione #ingredienti), condivisa
                      tramite le classi .carousel / .carousel-track e un unico script in fondo
                      alla pagina. Il nome di ciascuna tenuta è sovrapposto alla fotografia, in
-                     un riquadro di larghezza fissa uguale per tutte e cinque: risolve così sia
-                     la richiesta di un carosello interattivo, sia lo sbilanciamento della
-                     precedente griglia a 5 elementi. -->
+                     un riquadro di larghezza fissa uguale per tutte e cinque. -->
                 <div class="carousel" id="tenuteCarousel">
                     <button type="button" class="carousel-arrow carousel-prev" aria-label="Tenuta precedente">&#8249;</button>
                     <div class="carousel-track estate-track" tabindex="0" aria-label="Elenco scorrevole delle cinque tenute">
@@ -417,11 +406,11 @@
                 </div>
 
                 <!-- Mini grafico a barre, solo HTML/CSS: il consumo idrico equivalente
-                     misurato dall'indicatore VIVA "Acqua" (Water Footprint, ISO 14046),
-                     calcolato da Tasca d'Almerita ogni due anni. Le tre barre sono in scala
-                     tra loro (nessuno script: le altezze sono valori in pixel fissati nell'attributo style, calcolati sul massimo della serie), e raccontano un dato che il
-                     Report di Sostenibilità 2025 presenta con la stessa onestà: l'uso
-                     dell'acqua cresce con la siccità, non con una gestione peggiore. -->
+                     misurato dall'indicatore VIVA "Acqua" (Water Footprint, ISO 14046)
+                     nel 2020, 2022 e 2024 (fonte: Report di Sostenibilità 2025). Le tre
+                     barre sono in scala tra loro: nessuno script, le altezze sono valori
+                     in pixel fissati nell'attributo style, calcolati sul massimo della
+                     serie. -->
                 <div class="water-chart">
                     <h3>L'acqua, una risorsa da misurare</h3>
                     <p class="water-chart-intro">
@@ -456,10 +445,7 @@
                     </p>
                 </div>
 
-                <!-- Citazione di Alberto Tasca tratta dalla lettera di apertura del
-                     Report di Sostenibilità 2025 ("Presentazione"): il passaggio sul
-                     superamento della sola riduzione degli impatti, che dà il titolo a
-                     questa stessa sezione della pagina -->
+                <!-- Citazione di Alberto Tasca tratta dalla lettera di apertura del Report di Sostenibilità 2025 ("Presentazione"): il passaggio sul superamento della sola riduzione degli impatti -->
                 <blockquote class="pull-quote">
                     <p>"Oggi, dopo 15 anni di studio e sperimentazione, sentiamo che il
                        concetto di sostenibilità, inteso come semplice riduzione degli
@@ -468,10 +454,10 @@
                     <cite>Alberto Tasca, Report di Sostenibilità 2025</cite>
                 </blockquote>
 
-                <!-- Due fotografie ufficiali relative alla certificazione B Corp: la
-                     vendemmia a Regaleali (dall'articolo "Tasca d'Almerita è diventata
-                     una B Corp certificata") e la vista aerea del vigneto con i marchi
-                     reali delle tre certificazioni citate nel testo -->
+                <!-- Due fotografie relative alle certificazioni: la vendemmia a Regaleali
+                     (dall'articolo "Tasca d'Almerita è diventata una B Corp certificata")
+                     e la vista aerea del vigneto con i marchi delle tre certificazioni
+                     citate nel testo -->
                 <div class="photo-pair">
                     <figure>
                         <img src="img/bcorp_article.jpg" alt="Vendemmia a Regaleali con il marchio di certificazione B Corp">
@@ -532,8 +518,7 @@
                     </div>
                 </div>
 
-                <!-- Fotografia reale della vendemmia manuale nel vigneto di San Lucio,
-                     Tenuta Regaleali, fornita per il progetto -->
+                <!-- Fotografia della vendemmia manuale nel vigneto di San Lucio, Tenuta Regaleali -->
                 <figure class="photo-wide">
                     <img src="img/vendemmia_persone.jpg" alt="Vendemmia a mano nel vigneto di San Lucio, alla tenuta Regaleali" style="object-position: center 55%;">
                     <figcaption>Vendemmia a mano nel vigneto di San Lucio, Tenuta Regaleali.</figcaption>
